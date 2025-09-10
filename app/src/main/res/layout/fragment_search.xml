@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    tools:context=".fragment.SearchFragment">
+
+    <!-- TODO: Update blank fragment layout -->
+    <androidx.appcompat.widget.Toolbar
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:title="搜索" />
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_margin="10dp">
+        
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            
+            <EditText
+                android:id="@+id/et_search"
+                android:layout_toLeftOf="@id/btn_search"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="搜索备忘录"
+                android:textSize="14sp"
+                android:paddingLeft="10dp"
+                android:drawableLeft="@drawable/baseline_search_24"
+                android:background="@null"/>
+
+            <TextView
+                android:id="@+id/btn_search"
+                android:layout_centerVertical="true"
+                android:layout_alignParentRight="true"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:text="搜索"/>
+        </RelativeLayout>
+
+    </androidx.cardview.widget.CardView>
+    
+   <RelativeLayout
+       android:layout_width="match_parent"
+       android:layout_height="match_parent">
+
+       <androidx.appcompat.widget.LinearLayoutCompat
+           android:id="@+id/ll_empty"
+           android:layout_width="match_parent"
+           android:layout_height="match_parent"
+           android:gravity="center"
+           android:orientation="vertical">
+
+           <ImageView
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+               android:src="@mipmap/img_empty"/>
+
+           <TextView
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+               android:text="这里什么也没有"/>
+       </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+       <androidx.recyclerview.widget.RecyclerView
+           android:id="@+id/recyclerview"
+           tools:listitem="@layout/search_list_item"
+           android:layout_width="match_parent"
+           android:layout_height="match_parent"
+           app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"/>
+   </RelativeLayout>
+
+</androidx.appcompat.widget.LinearLayoutCompat>

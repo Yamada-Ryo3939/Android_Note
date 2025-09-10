@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".UserHelperActivity">
+
+    <!-- 工具栏 -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:navigationIcon="@drawable/baseline_arrow_back_24"
+        app:title="使用帮助" />
+
+    <!-- 帮助内容 -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- 问题1 -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. 备忘录内容的隐私能得到保障吗？"
+                android:textColor="#333333"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="我们非常重视您的隐私。所有备忘录内容均存储在您的本地设备上，不会上传至网络。除非您主动选择分享，否则您的数据不会被任何第三方获取。我们的应用遵循严格的隐私政策，确保您的信息得到全面保护。"
+                android:textColor="#999999"
+                android:lineSpacingMultiplier="1.2"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- 问题2 -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="2. 如何创建新的备忘录？"
+                android:textColor="#333333"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="点击主界面右下角的“+”按钮，输入备忘录标题和内容，完成后点击右上角的“保存”按钮即可创建新的备忘录。您还可以选择将重要备忘录置顶，以便快速访问。"
+                android:textColor="#999999"
+                android:lineSpacingMultiplier="1.2"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- 问题3 -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="3. 如何修改已有的备忘录？"
+                android:textColor="#333333"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="在备忘录列表中找到需要修改的备忘录，点击进入详情页面。点击右上角的“编辑”按钮，修改内容后再次点击“保存”按钮完成更新。"
+                android:textColor="#999999"
+                android:lineSpacingMultiplier="1.2"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- 问题4 -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="4. 如何删除备忘录？"
+                android:textColor="#333333"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="进入备忘录详情页面，点击右上角的“菜单”按钮，选择“删除”选项。系统会提示您确认删除操作，点击“确定”即可永久删除该备忘录。"
+                android:textColor="#999999"
+                android:lineSpacingMultiplier="1.2"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- 问题5 -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="5. 如何搜索备忘录？"
+                android:textColor="#333333"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="在主界面顶部的搜索栏中输入关键词，点击“搜索”按钮或按键盘的“回车”键，系统会显示所有包含该关键词的备忘录。"
+                android:textColor="#999999"
+                android:lineSpacingMultiplier="1.2"
+                android:layout_marginBottom="20dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+</androidx.appcompat.widget.LinearLayoutCompat>

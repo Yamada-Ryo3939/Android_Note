@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".AboutActivity">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:navigationIcon="@drawable/baseline_arrow_back_24"
+        app:title="关于APP"/>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="90dp"
+        android:layout_height="90dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="100dp"
+        app:cardCornerRadius="10dp"
+        app:cardElevation="0dp">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/img_logo"/>
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:lineSpacingExtra="6dp"
+        android:text="“智能备忘录” 是一款功能强大的移动端备忘录应用。它不仅具备基本的笔记记录功能，还支持用户根据需求创建、编辑、删除和搜索备忘录，界面简洁直观，操作便捷流畅。
+用户可以利用这款应用轻松管理日常生活和工作中的各类事务，无论是待办事项、灵感记录还是重要信息都能一键保存，随时查阅。独特的置顶功能，能让关键笔记始终触手可及，避免重要信息被海量记录淹没。
+除此之外，应用还提供分类管理和便捷搜索，助您迅速定位目标内容，极大提升信息管理效率，是您工作学习的得力助手。"
+        android:textSize="13sp"/>
+
+</androidx.appcompat.widget.LinearLayoutCompat>
